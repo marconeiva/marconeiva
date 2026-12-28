@@ -1,4 +1,4 @@
-# 👋 Hi, I'm a Senior SDET & QA Automation Engineer
+# 👋 Hi, I'm a Senior SDET & QA Engineer
 
 ### AI-Driven Quality Engineering | Distributed Systems | API & Data Testing
 
