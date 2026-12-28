@@ -1,4 +1,4 @@
-# 👋 Hi, I'm a Senior SDET & QA Engineer
+# 👋 Hi, I'm a Senior SDET & QA Automation Engineer
 
 ### AI-Driven Quality Engineering | Distributed Systems | API & Data Testing
 
@@ -13,8 +13,8 @@ My experience spans backend and API automation, distributed systems, data integr
 - 🤖 **AI-Driven QA:** Exploring multi-agent workflows to improve the Software Testing Life Cycle (STLC), including AI-assisted test generation, automation code review, and human-in-the-loop validation.
 - 🔄 **Distributed Systems:** Testing Golang microservices, RESTful APIs, Kafka consumers, topics, and message processing.
 - 📊 **Data Quality Engineering:** Building Python-based validation notebooks in Databricks Unity Catalog, working across Medallion Architecture layers to ensure data integrity and consistency.
-- ⚙️ **CI/CD Automation:** Integrating automated quality checks into GitHub Actions pipelines to support continuous testing and reliable releases.
-- 🧪 **Automation Engineering:** Developing and improving API, UI, integration, and regression automation strategies.
+- ⚙️ **CI/CD Automation:** Integrating automated quality checks into GitHub Actions pipelines.
+- 🧪 **Automation Engineering:** Developing API, UI, integration, and regression automation strategies.
 
 ---
 
@@ -22,43 +22,60 @@ My experience spans backend and API automation, distributed systems, data integr
 
 ### 💻 Languages
 
-\<p>   \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-239120?style=for-the-badge\&logo=csharp\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=postgresql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge\&logo=go\&logoColor=white)" /> \</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 
 ### 🧪 Test Automation & Quality Engineering
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge\&logo=playwright\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge\&logo=selenium\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white](https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge\&logo=cucumber\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Robot_Framework-000000?style=for-the-badge&logo=robotframework&logoColor=white](https://img.shields.io/badge/Robot_Framework-000000?style=for-the-badge\&logo=robotframework\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/TestNG-FF6C37?style=for-the-badge](https://img.shields.io/badge/TestNG-FF6C37?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/RestAssured-3982CE?style=for-the-badge](https://img.shields.io/badge/RestAssured-3982CE?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Newman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Newman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)" />
-\</p>
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white)
+![Robot Framework](https://img.shields.io/badge/Robot_Framework-000000?style=for-the-badge&logo=robotframework&logoColor=white)
+![TestNG](https://img.shields.io/badge/TestNG-FF6C37?style=for-the-badge)
+![RestAssured](https://img.shields.io/badge/RestAssured-3982CE?style=for-the-badge)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Newman](https://img.shields.io/badge/Newman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ### 🔌 Backend, Messaging & Data Engineering
 
-\<p>   \<img src="[https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge\&logo=apachekafka\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge\&logo=databricks\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge\&logo=apachespark\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" /> \</p>
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 ### ⚙️ DevOps, CI/CD & Infrastructure
 
-\<p>   \<img src="[https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge\&logo=githubactions\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge\&logo=kubernetes\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" /> \</p>
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ### 📈 Performance & Reliability
 
-\<p>   \<img src="[https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white](https://img.shields.io/badge/JMeter-D22128?style=for-the-badge\&logo=apachejmeter\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white](https://img.shields.io/badge/k6-7D64FF?style=for-the-badge\&logo=k6\&logoColor=white)" /> \</p>
+![JMeter](https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white)
 
 ### 🤖 AI & Intelligent Testing
 
-\<p>   \<img src="[https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge\&logo=openai\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/AI_Agents-6A5ACD?style=for-the-badge](https://img.shields.io/badge/AI_Agents-6A5ACD?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/LLM_Testing-0A7EA4?style=for-the-badge](https://img.shields.io/badge/LLM_Testing-0A7EA4?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Human_in_the_Loop-008080?style=for-the-badge](https://img.shields.io/badge/Human_in_the_Loop-008080?style=for-the-badge)" /> \</p>
+![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_Agents-6A5ACD?style=for-the-badge)
+![LLM Testing](https://img.shields.io/badge/LLM_Testing-0A7EA4?style=for-the-badge)
+![Human in the Loop](https://img.shields.io/badge/Human_in_the_Loop-008080?style=for-the-badge)
 
 ---
 
 ## 🎯 My Quality Engineering Philosophy
 
 - **Shift Left:** Bring testing and quality considerations into the earliest stages of development.
-- **Automate Intelligently:** Focus automation on meaningful coverage, maintainability, and fast feedback.
+- **Automate Intelligently:** Focus on meaningful coverage, maintainability, and fast feedback.
 - **Validate at Every Layer:** Test APIs, services, messaging, data pipelines, and end-to-end business workflows.
 - **Think Beyond Happy Paths:** Challenge systems with boundary conditions, invalid data, concurrency, and failure scenarios.
 - **Use AI Responsibly:** Leverage AI to accelerate engineering while keeping human judgment and accountability in the loop.
@@ -78,7 +95,9 @@ My experience spans backend and API automation, distributed systems, data integr
 
 ## 📫 Let's Connect
 
-\<p>   \<a href="[https://www.linkedin.com/in/marco-n-79171478](https://www.linkedin.com/in/marco-n-79171478)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://testgeneratorproai.com/](https://testgeneratorproai.com/)">     \<img src="[https://img.shields.io/badge/TestGeneratorProAI-Explore-6A5ACD?style=for-the-badge](https://img.shields.io/badge/TestGeneratorProAI-Explore-6A5ACD?style=for-the-badge)" />   \</a> \</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/marco-n-79171478)
+
+[![TestGeneratorProAI](https://img.shields.io/badge/TestGeneratorProAI-Explore-6A5ACD?style=for-the-badge)](https://testgeneratorproai.com/)
 
 💡 Always interested in exchanging ideas about test automation, distributed systems, AI, and the future of Quality Engineering.
 
