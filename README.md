@@ -1,90 +1,89 @@
-# 👋 Hey there! I'm Marco
+# 👋 Hi, I'm a Senior SDET & QA Engineer
 
-### Senior SDET | QA Automation Engineer | Quality Engineering Enthusiast
+### AI-Driven Quality Engineering | Distributed Systems | API & Data Testing
 
-I'm passionate about building reliable software, improving testing processes, and exploring how automation and AI can make software quality engineering smarter and more efficient.
+I'm a Senior Software Development Engineer in Test passionate about building reliable, scalable, and intelligent quality engineering solutions.
 
-My experience spans **test automation, backend/API testing, distributed systems, data validation, CI/CD, and AI-assisted quality engineering**. I enjoy getting under the hood of applications, understanding how systems communicate, finding edge cases, and making sure things work reliably at scale.
-
----
-
-### 🚀 What I'm currently working on
-
-- 🤖 Exploring **AI and multi-agent workflows** to accelerate the Software Testing Life Cycle (STLC), including AI-generated test cases and human-in-the-loop code reviews.
-- 🧪 Building and improving automated testing frameworks using **Java, Selenium, Playwright, TypeScript, Python, and Cucumber**.
-- ⚙️ Integrating automated tests into **CI/CD pipelines using GitHub Actions** to support shift-left testing and faster feedback.
-- 📡 Testing **Golang microservices, REST APIs, Kafka consumers, producers, and event-driven architectures**.
-- 📊 Working with **Databricks, Python notebooks, Unity Catalog, and Medallion Architecture** to validate data integrity across different processing layers.
-- 🐳 Experimenting with **Docker and Kubernetes (K8s)** to build and host test environments.
-- ⚡ Exploring performance, load, and stress testing with **JMeter and k6**.
+My experience spans backend and API automation, distributed systems, data integrity validation, CI/CD integration, and emerging AI-driven testing workflows. I enjoy bringing quality closer to development through **shift-left testing, automation, and intelligent engineering practices**.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+## 🚀 What I'm Working On
 
-**Programming & Scripting**
-- Java | Python | Golang | C# | JavaScript | TypeScript | SQL
-
-**Test Automation & Frameworks**
-- Playwright | Selenium WebDriver | Cucumber | TestNG
-- RestAssured | Robot Framework | SpecFlow
-- Postman | Newman | API & Integration Testing
-
-**Backend, Messaging & Data Engineering**
-- RESTful APIs | Microservices | Kafka
-- Databricks | Unity Catalog | Medallion Architecture
-- PostgreSQL | Oracle | DB2 | MySQL
-- MongoDB | Cassandra | SQL Server
-
-**DevOps & CI/CD**
-- GitHub Actions | Jenkins | Azure DevOps
-- Docker | Kubernetes | Git
-- CI/CD Automation | Shift-Left Testing
-
-**Performance & Quality Engineering**
-- Apache JMeter | k6 | NeoLoad
-- Load Testing | Stress Testing | Regression Testing
-- Data Integrity | Pipeline Validation | Exploratory Testing
-
-**AI & Emerging Technologies**
-- LLM-assisted Testing | Agentic AI Workflows
-- AI-generated Test Cases | Human-in-the-Loop Validation
-- AI-assisted Code Review | STLC Optimization
+- 🤖 **AI-Driven QA:** Exploring multi-agent workflows to improve the Software Testing Life Cycle (STLC), including AI-assisted test generation, automation code review, and human-in-the-loop validation.
+- 🔄 **Distributed Systems:** Testing Golang microservices, RESTful APIs, Kafka consumers, topics, and message processing.
+- 📊 **Data Quality Engineering:** Building Python-based validation notebooks in Databricks Unity Catalog, working across Medallion Architecture layers to ensure data integrity and consistency.
+- ⚙️ **CI/CD Automation:** Integrating automated quality checks into GitHub Actions pipelines to support continuous testing and reliable releases.
+- 🧪 **Automation Engineering:** Developing and improving API, UI, integration, and regression automation strategies.
 
 ---
 
-### 🧠 My Quality Engineering Philosophy
+## 🛠️ Tech Stack & Tools
 
-I believe quality should be built into the development process, not inspected only at the end.
+### 💻 Languages
 
-Some principles I enjoy applying:
+\<p>   \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-239120?style=for-the-badge\&logo=csharp\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=postgresql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge\&logo=go\&logoColor=white)" /> \</p>
 
-- Shift testing left and integrate quality checks into CI/CD.
-- Test beyond happy paths: boundaries, invalid data, edge cases, and unexpected workflows.
-- Validate systems at every layer: UI, API, services, messaging, and data.
-- Use automation to reduce repetitive work and increase meaningful test coverage.
-- Use AI to accelerate engineering while keeping human judgment and accountability in the loop.
+### 🧪 Test Automation & Quality Engineering
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge\&logo=playwright\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge\&logo=selenium\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white](https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge\&logo=cucumber\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Robot_Framework-000000?style=for-the-badge&logo=robotframework&logoColor=white](https://img.shields.io/badge/Robot_Framework-000000?style=for-the-badge\&logo=robotframework\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/TestNG-FF6C37?style=for-the-badge](https://img.shields.io/badge/TestNG-FF6C37?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/RestAssured-3982CE?style=for-the-badge](https://img.shields.io/badge/RestAssured-3982CE?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Newman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Newman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)" />
+\</p>
+
+### 🔌 Backend, Messaging & Data Engineering
+
+\<p>   \<img src="[https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge\&logo=apachekafka\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge\&logo=databricks\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge\&logo=apachespark\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" /> \</p>
+
+### ⚙️ DevOps, CI/CD & Infrastructure
+
+\<p>   \<img src="[https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge\&logo=githubactions\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge\&logo=kubernetes\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" /> \</p>
+
+### 📈 Performance & Reliability
+
+\<p>   \<img src="[https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white](https://img.shields.io/badge/JMeter-D22128?style=for-the-badge\&logo=apachejmeter\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white](https://img.shields.io/badge/k6-7D64FF?style=for-the-badge\&logo=k6\&logoColor=white)" /> \</p>
+
+### 🤖 AI & Intelligent Testing
+
+\<p>   \<img src="[https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge\&logo=openai\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/AI_Agents-6A5ACD?style=for-the-badge](https://img.shields.io/badge/AI_Agents-6A5ACD?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/LLM_Testing-0A7EA4?style=for-the-badge](https://img.shields.io/badge/LLM_Testing-0A7EA4?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Human_in_the_Loop-008080?style=for-the-badge](https://img.shields.io/badge/Human_in_the_Loop-008080?style=for-the-badge)" /> \</p>
 
 ---
 
-### 🌱 Always Learning
+## 🎯 My Quality Engineering Philosophy
 
-Currently exploring more about:
-- Kubernetes and cloud-native testing environments.
-- AI agents, MCP, and autonomous testing workflows.
-- Advanced Playwright and TypeScript automation.
-- AI/LLM evaluation and testing strategies.
-- DevSecOps and modern software delivery practices.
+- **Shift Left:** Bring testing and quality considerations into the earliest stages of development.
+- **Automate Intelligently:** Focus automation on meaningful coverage, maintainability, and fast feedback.
+- **Validate at Every Layer:** Test APIs, services, messaging, data pipelines, and end-to-end business workflows.
+- **Think Beyond Happy Paths:** Challenge systems with boundary conditions, invalid data, concurrency, and failure scenarios.
+- **Use AI Responsibly:** Leverage AI to accelerate engineering while keeping human judgment and accountability in the loop.
 
 ---
 
-### 📫 Let's Connect!
+## 🌱 Currently Exploring
 
-- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/marco-n-79171478)
-- 💻 GitHub: You're already here!
+- Advanced Playwright with TypeScript.
+- Multi-agent architectures for software testing and automation.
+- MCP and AI-assisted engineering workflows.
+- LLM evaluation and testing strategies.
+- DevSecOps, MLOps, and intelligent CI/CD quality gates.
+- Kubernetes-based test environments.
 
-### 🎹 A Little About Me
+---
 
-When I'm not breaking software (for the right reasons 😁), I enjoy practicing and playing the piano.
+## 📫 Let's Connect
 
-**Always curious. Always learning. Always testing!** 🚀
+\<p>   \<a href="[https://www.linkedin.com/in/marco-n-79171478](https://www.linkedin.com/in/marco-n-79171478)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://testgeneratorproai.com/](https://testgeneratorproai.com/)">     \<img src="[https://img.shields.io/badge/TestGeneratorProAI-Explore-6A5ACD?style=for-the-badge](https://img.shields.io/badge/TestGeneratorProAI-Explore-6A5ACD?style=for-the-badge)" />   \</a> \</p>
+
+💡 Always interested in exchanging ideas about test automation, distributed systems, AI, and the future of Quality Engineering.
+
+🎹 Fun fact: When I'm not testing software, I enjoy practicing and playing the piano.
+
+---
+
+⭐ *Building better software through smarter testing, automation, and continuous improvement.*
